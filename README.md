@@ -2,17 +2,7 @@
 
 ### AI-Powered Document Intelligence Assistant
 
-\<p align="center">   \<img src="docs/screenshots/06-dashboard.png" alt="DocuMind Dashboard" width="100%"> \</p>
 
-\<p align="center">   \<strong>Transform your documents into an intelligent, searchable knowledge base.\</strong> \</p>
-
-\<p align="center">   Ask questions. Discover insights. Get evidence-backed answers. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge\&logo=react\&logoColor=white)" alt="React">   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI">   \<img src="[https://img.shields.io/badge/Ollama-Local_AI-black?style=for-the-badge](https://img.shields.io/badge/Ollama-Local_AI-black?style=for-the-badge)" alt="Ollama"> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/RAG-Hybrid_Retrieval-8B5CF6?style=for-the-badge](https://img.shields.io/badge/RAG-Hybrid_Retrieval-8B5CF6?style=for-the-badge)" alt="RAG">   \<img src="[https://img.shields.io/badge/FAISS-Vector_Search-00A6D6?style=for-the-badge](https://img.shields.io/badge/FAISS-Vector_Search-00A6D6?style=for-the-badge)" alt="FAISS">   \<img src="[https://img.shields.io/badge/OFFLINE-Ready-22C55E?style=for-the-badge](https://img.shields.io/badge/OFFLINE-Ready-22C55E?style=for-the-badge)" alt="Offline Ready"> \</p>
-
----
 
 ## 🚀 Overview
 
