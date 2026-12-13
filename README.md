@@ -28,47 +28,27 @@ Unlike conventional cloud-dependent AI assistants, DocuMind is designed to perfo
 
 ---
 
+
 ## 📸 Application Showcase
 
-Explore the DocuMind interface and its major capabilities.
-
 ### 01. Dashboard
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/06-dashboard.png" width="100%" alt="DocuMind Dashboard">
-\</p>
+![DocuMind Dashboard](https://raw.githubusercontent.com/Abhi-munnoli/DocuMind/main/docs/screenshots/06-dashboard.png)
 
 ### 02. Document Upload
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/05-upload-interface.png" width="100%" alt="Document Upload">
-\</p>
+![Document Upload](https://raw.githubusercontent.com/Abhi-munnoli/DocuMind/main/docs/screenshots/05-upload-interface.png)
 
 ### 03. Document Management
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/04-document-management.png" width="100%" alt="Document Management">
-\</p>
+![Document Management](https://raw.githubusercontent.com/Abhi-munnoli/DocuMind/main/docs/screenshots/04-document-management.png)
 
 ### 04. AI Assistant
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/03-ai-assistant.png" width="100%" alt="AI Assistant">
-\</p>
+![AI Assistant](https://raw.githubusercontent.com/Abhi-munnoli/DocuMind/main/docs/screenshots/03-ai-assistant.png)
 
 ### 05. AI Chat – Cost Analysis
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/02-ai-chat-cost.png" width="100%" alt="AI Chat Cost Analysis">
-\</p>
+![AI Chat Cost](https://raw.githubusercontent.com/Abhi-munnoli/DocuMind/main/docs/screenshots/02-ai-chat-cost.png)
 
 ### 06. AI Chat – Security
+![AI Chat Security](https://raw.githubusercontent.com/Abhi-munnoli/DocuMind/main/docs/screenshots/01-ai-chat-security.png)
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/01-ai-chat-security.png" width="100%" alt="AI Chat Security">
-\</p>
-
----
 
 ## ⭐ Key Features
 
