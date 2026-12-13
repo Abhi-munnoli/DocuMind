@@ -28,53 +28,27 @@ Unlike conventional AI chat applications, DocuMind focuses on answering question
 
 **Ask questions. Retrieve evidence. Get answers grounded in your documents.**
 
-## 🖥️ Application Screenshots
 
-Explore the DocuMind application and its major interfaces.
+## 📸 Application Screenshots
 
-### 01. Overview Dashboard
+### 1. Dashboard
+![DocuMind Dashboard](docs/screenshots/06-dashboard.png)
 
-\<p align="center">   \<img src="docs/screenshots/06-dashboard.png" alt="DocuMind Overview Dashboard" width="100%"> \</p>
+### 2. Document Upload
+![Document Upload](docs/screenshots/05-upload-interface.png)
 
-\<p align="center">\<em>Centralized dashboard for document management, processing status and AI workspace access.\</em>\</p>
+### 3. Document Management
+![Document Management](docs/screenshots/04-document-management.png)
 
-### 02. Document Management
+### 4. AI Assistant
+![AI Assistant](docs/screenshots/03-ai-assistant.png)
 
-\<p align="center">   \<img src="docs/screenshots/04-document-management.png" alt="DocuMind Document Management" width="100%"> \</p>
+### 5. AI Chat – Cost Analysis
+![AI Chat Cost](docs/screenshots/02-ai-chat-cost.png)
 
-\<p align="center">\<em>Upload, organize, search and manage documents in your knowledge base.\</em>\</p>
+### 6. AI Chat – Security
+![AI Chat Security](docs/screenshots/01-ai-chat-security.png)
 
-### 03. Document Upload Interface
-
-\<p align="center">   \<img src="docs/screenshots/05-upload-interface.png" alt="DocuMind Document Upload" width="100%"> \</p>
-
-\<p align="center">\<em>Simple document selection and upload interface.\</em>\</p>
-
-### 04. AI Assistant Workspace
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/03-ai-assistant.png" alt="DocuMind AI Assistant" width="100%">
-\</p>
-
-\<p align="center">\<em>Interactive AI assistant for asking questions across uploaded documents.\</em>\</p>
-
-### 05. Document-Based Question Answering
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/01-ai-chat-security.png" alt="DocuMind Security Question Answer" width="100%">
-\</p>
-
-\<p align="center">\<em>AI-generated responses with supporting document references and page citations.\</em>\</p>
-
-### 06. Additional AI Conversation
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/02-ai-chat-cost.png" alt="DocuMind Cost Question Answer" width="100%">
-\</p>
-
-\<p align="center">\<em>Retrieving specific information and answering questions from uploaded documents.\</em>\</p>
-
----
 
 ## 🎯 Key Features
 
