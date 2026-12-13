@@ -1,0 +1,18 @@
+[
+  {
+    "question": "When is the Riverside office open?",
+    "relevant_documents": ["sample-handbook.txt"],
+    "expected_citations": [
+      {
+        "document": "sample-handbook.txt",
+        "page": 1
+      }
+    ],
+    "should_abstain": false
+  },
+  {
+    "question": "What is the company's moon-base launch date?",
+    "relevant_documents": [],
+    "should_abstain": true
+  }
+]
