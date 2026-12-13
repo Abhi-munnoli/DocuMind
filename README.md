@@ -1,77 +1,97 @@
-# ✨ DocuMind — AI-Powered Document Intelligence Assistant
+# ✨ DocuMind
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/06-dashboard.png" alt="DocuMind Dashboard" width="100%">
-\</p>
+### AI-Powered Document Intelligence Assistant
 
-\<h3 align="center">Transform Your Documents Into an Intelligent Knowledge Base\</h3>
+\<p align="center">   \<img src="docs/screenshots/06-dashboard.png" alt="DocuMind Dashboard" width="100%"> \</p>
 
-\<p align="center">
-&#x20; An AI-powered document intelligence platform that lets you upload, search, understand and interact with your documents using local Large Language Models.
-\</p>
+\<p align="center">   \<strong>Transform your documents into an intelligent, searchable knowledge base.\</strong> \</p>
+
+\<p align="center">   Ask questions. Discover insights. Get evidence-backed answers. \</p>
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge\&logo=react\&logoColor=white)" alt="React">   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI">   \<img src="[https://img.shields.io/badge/Ollama-Local_AI-black?style=for-the-badge](https://img.shields.io/badge/Ollama-Local_AI-black?style=for-the-badge)" alt="Ollama"> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/RAG-Hybrid_Retrieval-8B5CF6?style=for-the-badge](https://img.shields.io/badge/RAG-Hybrid_Retrieval-8B5CF6?style=for-the-badge)" alt="RAG">   \<img src="[https://img.shields.io/badge/FAISS-Vector_Search-00A6D6?style=for-the-badge](https://img.shields.io/badge/FAISS-Vector_Search-00A6D6?style=for-the-badge)" alt="FAISS">   \<img src="[https://img.shields.io/badge/AI-Offline_Ready-22C55E?style=for-the-badge](https://img.shields.io/badge/AI-Offline_Ready-22C55E?style=for-the-badge)" alt="Offline AI"> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/RAG-Hybrid_Retrieval-8B5CF6?style=for-the-badge](https://img.shields.io/badge/RAG-Hybrid_Retrieval-8B5CF6?style=for-the-badge)" alt="RAG">   \<img src="[https://img.shields.io/badge/FAISS-Vector_Search-00A6D6?style=for-the-badge](https://img.shields.io/badge/FAISS-Vector_Search-00A6D6?style=for-the-badge)" alt="FAISS">   \<img src="[https://img.shields.io/badge/OFFLINE-Ready-22C55E?style=for-the-badge](https://img.shields.io/badge/OFFLINE-Ready-22C55E?style=for-the-badge)" alt="Offline Ready"> \</p>
 
 ---
 
 ## 🚀 Overview
 
-**DocuMind** is an AI-powered document intelligence assistant designed to transform static documents into an interactive and searchable knowledge base.
+**DocuMind** is an AI-powered document intelligence platform that transforms static documents into an interactive knowledge base.
 
-Users can upload PDF, DOCX and TXT documents, ask questions in natural language, retrieve relevant information and receive context-grounded answers with supporting source citations.
+Upload your documents, ask questions in natural language, and receive intelligent answers supported by relevant document content and source citations.
 
-Built using a **Retrieval-Augmented Generation (RAG)** architecture, DocuMind combines semantic search, BM25 keyword retrieval, cross-encoder reranking and locally hosted language models.
+Powered by **Retrieval-Augmented Generation (RAG)**, DocuMind combines semantic search, BM25 keyword retrieval, cross-encoder reranking and locally hosted Large Language Models.
 
-Unlike conventional AI chat applications, DocuMind focuses on answering questions using evidence retrieved from the user's uploaded documents.
+Unlike conventional cloud-dependent AI assistants, DocuMind is designed to perform its core AI workflow locally, supporting offline document intelligence after initial setup.
 
-**Ask questions. Retrieve evidence. Get answers grounded in your documents.**
+> **Your Documents. Your Knowledge. Your AI.**
 
+---
 
-## 📸 Application Screenshots
+## 📸 Application Showcase
 
-### 1. Dashboard
-![DocuMind Dashboard](docs/screenshots/06-dashboard.png)
+Explore the DocuMind interface and its major capabilities.
 
-### 2. Document Upload
-![Document Upload](docs/screenshots/05-upload-interface.png)
+### 01. Dashboard
 
-### 3. Document Management
-![Document Management](docs/screenshots/04-document-management.png)
+\<p align="center">
+&#x20; \<img src="docs/screenshots/06-dashboard.png" width="100%" alt="DocuMind Dashboard">
+\</p>
 
-### 4. AI Assistant
-![AI Assistant](docs/screenshots/03-ai-assistant.png)
+### 02. Document Upload
 
-### 5. AI Chat – Cost Analysis
-![AI Chat Cost](docs/screenshots/02-ai-chat-cost.png)
+\<p align="center">
+&#x20; \<img src="docs/screenshots/05-upload-interface.png" width="100%" alt="Document Upload">
+\</p>
 
-### 6. AI Chat – Security
-![AI Chat Security](docs/screenshots/01-ai-chat-security.png)
+### 03. Document Management
 
+\<p align="center">
+&#x20; \<img src="docs/screenshots/04-document-management.png" width="100%" alt="Document Management">
+\</p>
 
-## 🎯 Key Features
+### 04. AI Assistant
+
+\<p align="center">
+&#x20; \<img src="docs/screenshots/03-ai-assistant.png" width="100%" alt="AI Assistant">
+\</p>
+
+### 05. AI Chat – Cost Analysis
+
+\<p align="center">
+&#x20; \<img src="docs/screenshots/02-ai-chat-cost.png" width="100%" alt="AI Chat Cost Analysis">
+\</p>
+
+### 06. AI Chat – Security
+
+\<p align="center">
+&#x20; \<img src="docs/screenshots/01-ai-chat-security.png" width="100%" alt="AI Chat Security">
+\</p>
+
+---
+
+## ⭐ Key Features
 
 | Feature                   | Description                                                 |
 | ------------------------- | ----------------------------------------------------------- |
-| 📄 Document Upload        | Upload PDF, DOCX and TXT documents.                         |
-| 🧠 AI-Powered Q&A         | Ask natural-language questions about uploaded documents.    |
-| 🔍 Semantic Search        | Retrieve relevant information using contextual meaning.     |
+| 📄 Document Upload        | Upload PDF, DOCX and TXT files.                             |
+| 🧠 AI-Powered Q&A         | Ask questions using natural language.                       |
+| 🔍 Semantic Search        | Find information based on contextual meaning.               |
 | ⚡ Hybrid Retrieval        | Combine semantic search with BM25 keyword retrieval.        |
-| 🎯 Intelligent Reranking  | Improve retrieval relevance using a cross-encoder.          |
-| 📚 Source Citations       | Display document names and page references with answers.    |
+| 🎯 Intelligent Reranking  | Improve relevance using a cross-encoder.                    |
+| 📚 Source Citations       | Display document names and page references.                 |
 | 💬 Conversation History   | Maintain and revisit previous conversations.                |
 | 🛡️ Hallucination Control | Abstain when sufficient supporting evidence is unavailable. |
-| 🔒 Local AI Processing    | Generate answers using a locally hosted language model.     |
+| 🔒 Local AI Processing    | Generate answers using locally hosted models.               |
 | 📊 Document Management    | Track uploaded documents and processing status.             |
-| 🌙 Dark Theme             | Modern and responsive user interface.                       |
-| 🔄 Persistent Indexing    | Store and reload document indexes.                          |
+| 🌙 Modern Interface       | Dark-themed, responsive user experience.                    |
+| 🔄 Persistent Indexing    | Save and reload document indexes.                           |
 
 ---
 
 ## 🏗️ System Architecture
 
-DocuMind follows a Retrieval-Augmented Generation architecture that combines document processing, hybrid information retrieval and local AI-based answer generation.
+DocuMind uses a Retrieval-Augmented Generation architecture to retrieve relevant document information before generating answers.
 
 ```mermaid
 flowchart TD
@@ -101,18 +121,18 @@ flowchart TD
     Q --> B
 ```
 
-### 🔄 How It Works
+### 🔄 How DocuMind Works
 
-1. **Document Upload:** Users upload supported documents through the React frontend.
-2. **Text Extraction:** PyMuPDF and python-docx extract document content.
-3. **Text Chunking:** Extracted content is divided into smaller searchable chunks.
-4. **Embedding Generation:** BGE converts document chunks into semantic vector representations.
-5. **Vector Indexing:** FAISS stores document embeddings for similarity search.
-6. **Keyword Indexing:** BM25 creates a keyword-based retrieval index.
-7. **Hybrid Retrieval:** Semantic and keyword search retrieve relevant document chunks.
-8. **Reranking:** A cross-encoder reranks retrieved chunks based on relevance.
-9. **Answer Generation:** The local Llama model generates an answer using retrieved evidence.
-10. **Source Citation:** DocuMind provides supporting document references and page numbers.
+1. **Upload:** The user uploads a PDF, DOCX or TXT document.
+2. **Extraction:** Document content is extracted using appropriate processing libraries.
+3. **Chunking:** Extracted content is divided into searchable sections.
+4. **Embedding:** BGE converts text chunks into semantic vectors.
+5. **Indexing:** FAISS stores vector representations.
+6. **Keyword Search:** BM25 builds a keyword-based retrieval index.
+7. **Hybrid Retrieval:** Relevant content is retrieved using semantic and keyword search.
+8. **Reranking:** A cross-encoder improves the relevance of retrieved content.
+9. **AI Generation:** Llama 3.2 generates an answer using the retrieved context.
+10. **Citation:** Supporting document references and page numbers are returned.
 
 ---
 
@@ -134,14 +154,14 @@ flowchart TD
 - SQLAlchemy
 - SQLite
 
-### Artificial Intelligence and Machine Learning
+### Artificial Intelligence & Machine Learning
 
 - Ollama
 - Llama 3.2 3B
 - BAAI/bge-small-en-v1.5
 - cross-encoder/ms-marco-MiniLM-L-6-v2
 
-### Retrieval and Document Processing
+### Retrieval & Document Processing
 
 - FAISS CPU
 - BM25
@@ -149,55 +169,66 @@ flowchart TD
 - python-docx
 - Tesseract OCR
 
-### Monitoring and Visualization
+### Monitoring & Visualization
 
 - psutil
 - Plotly
 
 ---
 
-## 🧠 AI Models and Their Roles
+## 🧠 AI Models and Their Responsibilities
 
-| Model / Technology                   | Purpose                                    |
-| ------------------------------------ | ------------------------------------------ |
-| Llama 3.2 3B                         | Local language model for answer generation |
-| BAAI/bge-small-en-v1.5               | Semantic embedding generation              |
-| cross-encoder/ms-marco-MiniLM-L-6-v2 | Search result reranking                    |
-| BM25                                 | Keyword-based retrieval                    |
-| FAISS                                | Vector similarity search                   |
+| Model / Technology     | Purpose                       |
+| ---------------------- | ----------------------------- |
+| Llama 3.2 3B           | Local AI answer generation    |
+| BAAI/bge-small-en-v1.5 | Semantic embedding generation |
+| Cross-Encoder MiniLM   | Search result reranking       |
+| BM25                   | Keyword-based retrieval       |
+| FAISS                  | Vector similarity search      |
 
 ---
 
-## ⚙️ Installation and Setup
+## 🔐 Privacy & Offline AI Capability
+
+DocuMind is designed around locally executed AI processing.
+
+- Local LLM inference through Ollama.
+- Locally stored embedding and reranking models.
+- Local vector indexing using FAISS.
+- Local metadata storage using SQLite.
+- No external AI API is required by the configured RAG workflow.
+
+**Offline operation:** An internet connection is required initially to install dependencies and download models. Once all required resources are available locally and the application is configured correctly, its core document question-answering workflow can operate without internet access.
+
+---
+
+## ⚙️ Installation & Setup
 
 ### Prerequisites
 
-Install the following software:
+Install the following:
 
 - Python 3.11
 - Node.js and npm
 - Ollama
-- Git
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DocuMind.git
-
+git clone https://github.com/Abhi-munnoli/DocuMind.git
 cd DocuMind
 ```
 
 ### 2. Backend Setup
 
-Create a Python virtual environment:
+Create and activate a virtual environment:
 
 ```powershell
 py -3.11 -m venv .venv
-
 .\.venv\Scripts\Activate.ps1
 ```
 
-Install backend dependencies:
+Install dependencies:
 
 ```powershell
 pip install -r requirements.txt
@@ -211,7 +242,7 @@ Copy-Item .env.example .env
 
 Configure the required environment variables and local model paths in `.env`.
 
-### 3. Set Up Ollama
+### 3. Configure Ollama
 
 Install Ollama and download the language model:
 
@@ -219,29 +250,25 @@ Install Ollama and download the language model:
 ollama pull llama3.2:3b
 ```
 
-Start the Ollama service:
+Start Ollama:
 
 ```bash
 ollama serve
 ```
 
-Ensure the embedding and reranking models are also downloaded and configured locally.
+Ensure that the embedding and reranking models are also downloaded and configured locally.
 
 ### 4. Start the Backend
 
-From the project root directory:
+From the project root:
 
 ```powershell
 py -3.11 -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000
 ```
 
-Backend URL:
+Backend: `http://localhost:8000`
 
-`http://localhost:8000`
-
-API documentation:
-
-`http://localhost:8000/docs`
+API documentation: `http://localhost:8000/docs`
 
 ### 5. Start the Frontend
 
@@ -249,54 +276,34 @@ Open another terminal:
 
 ```powershell
 cd frontend
-
 npm install
-
 npm run dev
 ```
 
-Frontend URL:
-
-`http://localhost:5173`
+Frontend: `http://localhost:5173`
 
 ---
 
 ## 📌 How to Use DocuMind
 
-1. Open the DocuMind web application.
+1. Open the application in your browser.
 2. Navigate to the Documents section.
 3. Upload a PDF, DOCX or TXT document.
-4. Wait for document processing and indexing to complete.
+4. Wait for document processing and indexing.
 5. Open the AI Assistant.
 6. Ask questions related to your uploaded documents.
-7. Review the generated answers and supporting source citations.
+7. Review answers and supporting source citations.
 8. Ask follow-up questions to explore the document further.
 
 ---
 
-## 🔐 Privacy and Offline Capability
+## 🧪 Testing & Validation
 
-DocuMind is designed around local AI processing.
-
-- Ollama runs the language model locally.
-- Embeddings and reranking can use locally stored model files.
-- FAISS supports local vector indexing.
-- SQLite provides local metadata storage.
-- The configured RAG workflow can operate without external AI API calls.
-
-**Offline requirement:** Internet access is required during initial installation and model downloads. After all required dependencies and models are installed, the configured local AI workflow can operate offline.
-
-Actual offline operation depends on the application configuration and availability of all required local resources.
-
----
-
-## 🧪 Testing and Validation
-
-The project includes validation of important application components.
+The project includes validation of the following components:
 
 | Component           | Validation                             |
 | ------------------- | -------------------------------------- |
-| Backend             | Automated API and service tests        |
+| Backend             | API and service tests                  |
 | Frontend            | Component tests and production build   |
 | Document Processing | PDF extraction and chunking            |
 | Embeddings          | Local semantic embedding generation    |
@@ -319,7 +326,7 @@ The project includes validation of important application components.
 - Multi-language document understanding.
 - Advanced metadata filtering.
 - Improved conversational memory.
-- Support for additional document formats.
+- Additional document format support.
 - Role-based access control.
 - Advanced retrieval evaluation and analytics.
 - Enterprise deployment capabilities.
@@ -328,10 +335,10 @@ The project includes validation of important application components.
 
 ## 🤝 Contributing
 
-Contributions, suggestions and bug reports are welcome.
+Contributions, suggestions and bug reports are welcome!
 
-1. Fork the repository.
-2. Create a new feature branch.
+1. Fork this repository.
+2. Create a feature branch.
 3. Implement your changes.
 4. Test your implementation.
 5. Submit a pull request.
@@ -340,24 +347,22 @@ Contributions, suggestions and bug reports are welcome.
 
 ## 📜 License
 
-This project is intended to be distributed under the MIT License. See the `LICENSE` file for details.
+This project is intended to be distributed under the MIT License. Refer to the `LICENSE` file for the applicable terms.
 
 ---
 
 ## 👨‍💻 Author
 
-**Abhinandan Babu Munnoli**
+\<p align="center">   \<strong>Abhinandan Babu Munnoli\</strong>\<br>   Computer Science & Engineering \</p>
 
-Computer Science & Engineering
-
-Interested in Artificial Intelligence, Machine Learning, Full-Stack Development and Intelligent Systems.
+\<p align="center">   Interested in Artificial Intelligence, Machine Learning, Full-Stack Development and Intelligent Systems. \</p>
 
 ---
 
 \<p align="center">
-&#x20; \<strong>DocuMind — Your Documents. Your Knowledge. Your AI.\</strong>
+&#x20; \<strong>✨ DocuMind — Your Documents. Your Knowledge. Your AI. ✨\</strong>
 \</p>
 
 \<p align="center">
-&#x20; If you find this project interesting, consider giving the repository a ⭐
+&#x20; If you find this project interesting, consider giving it a ⭐ on GitHub!
 \</p>
